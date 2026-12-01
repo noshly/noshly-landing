@@ -63,7 +63,13 @@ export default {
             autoplay: true,
         })
 
-        window.addEventListener('load', () => {
+        // Play the intro once the page has loaded. If the load event already fired
+        // (fast/cached loads, embedded previews), run it right away; a fallback timer
+        // makes sure the loader never stays up indefinitely.
+        const startIntro = () => {
+            if (this.introStarted) return
+            this.introStarted = true
+            clearTimeout(this.introFallback)
             this.itl = gsap.timeline({
                 onComplete: () => {
                     this.pan.cleanup()
@@ -99,7 +105,14 @@ export default {
                     ease: 'elastic.out(1, .75)'
                 }, 2.25)
                 .add(() => this.$refs.box.tl?.play(), 2.25)
-        })
+        }
+
+        if (document.readyState === 'complete') {
+            startIntro()
+        } else {
+            window.addEventListener('load', startIntro, { once: true })
+            this.introFallback = setTimeout(startIntro, 8000)
+        }
     },
 
     computed: {
