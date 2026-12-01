@@ -78,7 +78,9 @@ export default {
 
   prismic: {
     endpoint: apiEndpoint,
-    modern: true
+    modern: true,
+    // Content is local (data/homepage.json); no Prismic toolbar/preview needed
+    preview: false
     /* see configuration for more */
   },
 

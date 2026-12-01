@@ -172,14 +172,11 @@ import { qs } from '~/assets/js/utils/common'
 
 export default {
     mixins: [Page],
-    async asyncData({ $prismic, params, error }) {
-        const document = await $prismic.api.getSingle('homepage')
-
-        if (document) {
-            return { ...document }
-        } else {
-            error({ statusCode: 404, message: 'Page not found' })
-        }
+    // Content was exported from Prismic and now lives in data/homepage.json.
+    // Edit that file to change page text; images live in static/cms/.
+    asyncData() {
+        const document = require('~/data/homepage.json')
+        return { ...JSON.parse(JSON.stringify(document)) }
     },
 
     async mounted() {

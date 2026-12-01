@@ -17,10 +17,10 @@
                         </p>
                     </div>
                     <div class="w-full max-w-[60rem]">
-                        <a href="mailto:info@noshly.com"
+                        <a href="mailto:info@noshly.io"
                             class="inline-flex flex-col items-start text-15 s:text-22 leading-[1.5]">
                             <span class="font-bold">Contact</span>
-                            <span>info@noshly.com</span>
+                            <span>info@noshly.io</span>
                         </a>
                         <div class="hidden flex-col items-start mt-20 s:mt-40">
                             <span class="font-bold text-15 s:text-22 leading-[1.5]">Connect</span>

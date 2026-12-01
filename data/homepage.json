@@ -1,0 +1,345 @@
+{
+  "id": "ZEI5XhEAACUAuDdo",
+  "type": "homepage",
+  "data": {
+    "hero_title": "Everybody eats",
+    "hero": {
+      "dimensions": {
+        "width": 1799,
+        "height": 1029
+      },
+      "alt": null,
+      "copyright": null,
+      "url": "/cms/image-1-472ab6ff.jpg",
+      "id": "ZEI5WREAACYAuDdR",
+      "edit": {
+        "x": 0,
+        "y": 0,
+        "zoom": 1,
+        "background": "#fff"
+      }
+    },
+    "intro_label": "Enriching the lives of chefs",
+    "intro_text": [
+      {
+        "type": "heading2",
+        "text": "Noshly is here to support & uplift the chef community by encouraging creativity and connecting it to the world.",
+        "spans": [
+          {
+            "start": 18,
+            "end": 34,
+            "type": "strong"
+          }
+        ]
+      }
+    ],
+    "intro_images": [
+      {
+        "image": {
+          "dimensions": {
+            "width": 500,
+            "height": 700
+          },
+          "alt": null,
+          "copyright": null,
+          "url": "/cms/image-9-66c103de.jpg",
+          "id": "ZEI_4REAACYAuFL4",
+          "edit": {
+            "x": 0,
+            "y": -25,
+            "zoom": 0.29994001199760045,
+            "background": "#fff"
+          }
+        }
+      },
+      {
+        "image": {
+          "dimensions": {
+            "width": 500,
+            "height": 700
+          },
+          "alt": null,
+          "copyright": null,
+          "url": "/cms/image-4-e4327cc5.jpg",
+          "id": "ZEI_4REAACYAuFL3",
+          "edit": {
+            "x": 0,
+            "y": -25,
+            "zoom": 0.2741228070175439,
+            "background": "#fff"
+          }
+        }
+      },
+      {
+        "image": {
+          "dimensions": {
+            "width": 500,
+            "height": 700
+          },
+          "alt": null,
+          "copyright": null,
+          "url": "/cms/image-1-0b901f4d.jpg",
+          "id": "ZEI_4REAACUAuFLy",
+          "edit": {
+            "x": 0,
+            "y": -25,
+            "zoom": 0.3207184092366902,
+            "background": "#fff"
+          }
+        }
+      },
+      {
+        "image": {
+          "dimensions": {
+            "width": 500,
+            "height": 700
+          },
+          "alt": null,
+          "copyright": null,
+          "url": "/cms/image-8-699f15cf.jpg",
+          "id": "ZEI_4REAACYAuFL0",
+          "edit": {
+            "x": 0,
+            "y": -25,
+            "zoom": 0.2741228070175439,
+            "background": "#fff"
+          }
+        }
+      },
+      {
+        "image": {
+          "dimensions": {
+            "width": 500,
+            "height": 700
+          },
+          "alt": null,
+          "copyright": null,
+          "url": "/cms/image-6-bf9b83df.jpg",
+          "id": "ZEI_4REAACYAuFL-",
+          "edit": {
+            "x": 0,
+            "y": -25,
+            "zoom": 0.228310502283105,
+            "background": "#fff"
+          }
+        }
+      }
+    ],
+    "freedom_label": "Freedom",
+    "freedom_title": "Break from the norm",
+    "freedom_text": [
+      {
+        "type": "paragraph",
+        "text": "Noshly is perfect for chefs searching for an alternative to the traditional restaurant gig. Set up your concept and post it on days that work for you. ",
+        "spans": []
+      },
+      {
+        "type": "paragraph",
+        "text": "Traveling? Take Noshly with you and share your skills with the world.",
+        "spans": []
+      }
+    ],
+    "convienience_label": "Convienience",
+    "convienience_title": "Post and host",
+    "convienience_text": [
+      {
+        "type": "paragraph",
+        "text": "Noshly promotes your pop-up and handles reservations, so you can focus on what matters most: your passion for food. ",
+        "spans": []
+      }
+    ],
+    "creative_title": "Let's get creative",
+    "creative_text": [
+      {
+        "type": "paragraph",
+        "text": "Turn our team loose on your concept. From menu design to custom merchandise, Noshly will bring that one-of-a-kind brand you’ve imagined to reality.",
+        "spans": []
+      }
+    ],
+    "divider_image": {
+      "dimensions": {
+        "width": 2694,
+        "height": 1796
+      },
+      "alt": null,
+      "copyright": null,
+      "url": "/cms/image-7-f2b7b2cb.jpg",
+      "id": "ZEI_4REAACQAuFLz",
+      "edit": {
+        "x": 0,
+        "y": 0,
+        "zoom": 1,
+        "background": "#fff"
+      }
+    },
+    "cards_title": [
+      {
+        "type": "heading2",
+        "text": "You bring the food, we bring the rest",
+        "spans": [
+          {
+            "start": 20,
+            "end": 37,
+            "type": "strong"
+          }
+        ]
+      }
+    ],
+    "cards_text": [
+      {
+        "type": "paragraph",
+        "text": "Noshly purpose built features allow independent chefs to operate their unique pop-up events efficiently, build customer base and boost profits.",
+        "spans": []
+      }
+    ],
+    "cards": [
+      {
+        "image": {
+          "dimensions": {
+            "width": 1042,
+            "height": 466
+          },
+          "alt": null,
+          "copyright": null,
+          "url": "/cms/illus-2-126801c5.png",
+          "id": "ZEJFxhEAACQAuG6J",
+          "edit": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "background": "transparent"
+          }
+        },
+        "title": "NoshlySeat",
+        "text": [
+          {
+            "type": "paragraph",
+            "text": "NoshlySeat is the heart of our pop-up event management system. ",
+            "spans": [
+              {
+                "start": 31,
+                "end": 63,
+                "type": "em"
+              },
+              {
+                "start": 31,
+                "end": 63,
+                "type": "strong"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "With organizational essentials like Noshly’s Pop-up Calendar, chefs have the power to pick the perfect day to host thier event and schedule in prep-days.",
+            "spans": []
+          }
+        ]
+      },
+      {
+        "image": {
+          "dimensions": {
+            "width": 1042,
+            "height": 466
+          },
+          "alt": null,
+          "copyright": null,
+          "url": "/cms/illus-2-126801c5.png",
+          "id": "ZEJFxhEAACQAuG6J",
+          "edit": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "background": "transparent"
+          }
+        },
+        "title": "Track & budget",
+        "text": [
+          {
+            "type": "paragraph",
+            "text": "Built into Noshly is our easy to use inventory system.",
+            "spans": [
+              {
+                "start": 25,
+                "end": 54,
+                "type": "em"
+              },
+              {
+                "start": 25,
+                "end": 54,
+                "type": "strong"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Noshly chefs have total transparency when tracking expenses along with support in calculating budgets and figuring food cost before posting their pop-up.",
+            "spans": []
+          }
+        ]
+      },
+      {
+        "image": {
+          "dimensions": {
+            "width": 1042,
+            "height": 466
+          },
+          "alt": null,
+          "copyright": null,
+          "url": "/cms/illus-1-58768029.png",
+          "id": "ZEJFxhEAACQAuG6I",
+          "edit": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "background": "transparent"
+          }
+        },
+        "title": "Venue+",
+        "text": [
+          {
+            "type": "paragraph",
+            "text": "Venue+ connects chefs to a selection of available venues that compliment the event details.",
+            "spans": [
+              {
+                "start": 7,
+                "end": 56,
+                "type": "em"
+              },
+              {
+                "start": 7,
+                "end": 56,
+                "type": "strong"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Whether it’s an intimate eight-seat Omakase or the hottest smash burger concept, Venue+ has the setting.",
+            "spans": []
+          }
+        ]
+      }
+    ],
+    "contact_title": [
+      {
+        "type": "heading2",
+        "text": "Bring your vision to life with Noshly.",
+        "spans": [
+          {
+            "start": 11,
+            "end": 25,
+            "type": "strong"
+          }
+        ]
+      }
+    ],
+    "contact_text": [
+      {
+        "type": "paragraph",
+        "text": "Noshly is ideal way to host culinary pop-ups. Our platform provides chefs with essential tools they need to host and manage successful pop-up events. With Noshly, chefs finally have the support to create and grow their concepts on thier terms.",
+        "spans": []
+      }
+    ],
+    "contact_image": {}
+  }
+}
